@@ -1,6 +1,9 @@
+import { MapPin } from "lucide-react";
+
 const experiences = [
   {
     company: "Relevantz Technology Services",
+    location: "Chennai, India",
     role: "Senior Software Engineer",
     duration: "Jun 2024 - Nov 2026",
     responsibilities: [
@@ -17,6 +20,7 @@ const experiences = [
   },
   {
     company: "Doodleblue Innovations",
+    location: "Chennai, India",
     role: "Software Engineer",
     duration: "Jun 2022 - Mar 2024",
     responsibilities: [
@@ -29,6 +33,7 @@ const experiences = [
   },
   {
     company: "Dart Innovations",
+    location: "Chennai, India",
     role: "Software Engineer",
     duration: "Feb 2019 - May 2022",
     responsibilities: [
@@ -59,9 +64,14 @@ export default function Experience() {
               key={experience.company}
               className="gradient-border rounded-xl bg-[#111b30] p-6 sm:p-8"
             >
-              <div className="flex flex-wrap items-center justify-between gap-3 mb-3">
+              <div className="flex flex-wrap items-start justify-between gap-3 mb-3">
                 <div>
                   <h3 className="text-2xl font-bold">{experience.company}</h3>
+
+                  <p className="mt-2 flex items-center gap-2 text-sm text-gray-400">
+                    <MapPin size={15} className="text-indigo-400" />
+                    {experience.location}
+                  </p>
                 </div>
                 <div>
                   <span className="mt-5 leading-7 text-gray-400">
