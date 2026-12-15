@@ -71,7 +71,7 @@ export default function Hero() {
             </a>
 
             <a
-              href="/resume.pdf"
+              href="/Balakrishnan_Senior_Software_Engineer.pdf"
               download="Balakrishnan_Senior_Software_Engineer.pdf"
               className="flex items-center gap-2 rounded-lg border border-white/20 px-6 py-3 transition hover:border-indigo-400"
             >
