@@ -19,7 +19,7 @@ const skillGroups = [
   },
   {
     title: "API & Development",
-    skills: ["REST APIs", "GraphQL", "Axios", "Git", "Postman"],
+    skills: ["RESTful API", "GraphQL", "Axios", "Git", "Postman"],
   },
   {
     title: "Backend & Tools",

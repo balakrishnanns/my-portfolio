@@ -44,9 +44,9 @@ export default function Hero() {
     <section id="home" className="flex min-h-screen items-center pt-20">
       <div className="container-custom grid items-center gap-12 md:grid-cols-2">
         <div>
-          <p className="mb-5 font-medium text-indigo-400">
+          {/* <p className="mb-5 font-medium text-indigo-400">
             HELLO, WELCOME TO MY PORTFOLIO
-          </p>
+          </p> */}
 
           <h1 className="text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl">
             Hi, I'm <span className="gradient-text">Balakrishnan</span>

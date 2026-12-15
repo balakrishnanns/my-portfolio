@@ -7,14 +7,14 @@ const projects = [
     category: "Ecommerce Platform",
     description:
       "An application supporting heavy-duty truck inventory, recycling and warranty-related workflows.",
-    technologies: ["React Js", "JavaScript", "TypeScript", "Redux", "Material UI", "Express Js", "REST API", "Git", "Postman"],
+    technologies: ["React Js", "JavaScript", "TypeScript", "Redux", "Material UI", "Express.js", "RESTful API", "Git", "Postman"],
   },
   {
     title: "Apixio TrueCostConnect",
     category: "Healthcare",
     description:
       "Healthcare Claims Management Platform for managing claims processing and workflows between hospitals.",
-    technologies: ["React Js", "JavaScript", "TypeScript", "Context API", "Jest", "AgGrid", "Git", "Postman"],
+    technologies: ["React Js", "JavaScript", "TypeScript", "Context API", "Jest", "AG Grid", "Git", "Postman"],
   },
   {
     title: "Asian Paints Garage",
