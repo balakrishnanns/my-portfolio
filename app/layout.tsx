@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Balakrishnan | Senior React.js Developer",
+  title: "Balakrishnan | Senior Software Engineer",
   description:
     "Portfolio of a Senior Frontend Developer specializing in React.js, Next.js, TypeScript and modern web development.",
   keywords: [
