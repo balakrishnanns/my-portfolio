@@ -22,10 +22,11 @@ const skillGroups = [
     skills: ["RESTful API", "GraphQL", "Axios", "Git", "Postman"],
   },
   {
-    title: "Backend & Tools",
+    title: "Learning Backend & Tools",
     skills: [
       "Java Basics",
-      "Spring Boot (Learning)",
+      "Spring Boot",
+      "Microservice",
       "MySQL",
       "Docker",
       "GitHub Actions",
