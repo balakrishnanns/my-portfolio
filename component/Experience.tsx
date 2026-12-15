@@ -4,7 +4,7 @@ const experiences = [
     role: "Senior Software Engineer",
     duration: "Jun 2024 - Nov 2026",
     responsibilities: [
-      "Owned frontend feature development end to end, from requirement analysis through implementation, API integration,debugging, testing, and delivery",
+      "Owned frontend feature development end to end, from requirement analysis through implementation, API integration, debugging, testing, and delivery",
       "Built and maintained reusable, scalable UI components using React.js and TypeScript, following consistent design and coding standards.",
       "Designed application state management with React Context API, keeping state maintainable across features.",
       "Reviewed frontend code and gave technical feedback that improved code quality, consistency, and maintainability.",
