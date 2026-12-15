@@ -26,8 +26,12 @@ export default function About() {
           <p>
             I am passionate about learning new technologies and continuously
             enhancing my technical expertise. Currently, I am expanding my
-            backend development skills by exploring Java, Spring Boot, and
-            MySQL.
+            backend development skills by learning
+            <span className="font-semibold text-emerald-400">
+              {" "}
+              Java, Spring Boot, and MySQL
+            </span>
+            , with the goal of building full-stack applications.
           </p>
         </div>
 
