@@ -1,0 +1,56 @@
+
+@import "tailwindcss";
+
+:root {
+  --background: #080d1a;
+  --foreground: #f8fafc;
+}
+
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+::selection {
+  background: #6366f1;
+  color: white;
+}
+
+.container-custom {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section-padding {
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #818cf8, #38bdf8);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.gradient-border {
+  border: 1px solid rgba(129, 140, 248, 0.25);
+}
+
+html {
+  scroll-padding-top: 90px;
+}
+
+@media (max-width: 640px) {
+  .section-padding {
+    padding-top: 70px;
+    padding-bottom: 70px;
+  }
+}
