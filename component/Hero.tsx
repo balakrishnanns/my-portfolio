@@ -41,7 +41,10 @@ export default function Hero() {
     </svg>
   );
   return (
-    <section id="home" className="flex min-h-screen items-center pb-16 pt-24 md:pb-0 md:pt-20">
+    <section
+      id="home"
+      className="flex min-h-screen items-center pb-16 pt-24 md:pb-0 md:pt-20"
+    >
       <div className="container-custom grid items-center gap-12 md:grid-cols-2">
         <div>
           {/* <p className="mb-5 font-medium text-indigo-400">
@@ -127,7 +130,7 @@ export default function Hero() {
                 <span className="relative inline-flex h-3 w-3 rounded-full bg-green-400" />
               </span>
               <span className="text-sm font-medium text-gray-200">
-                Available for hire
+                Actively Seeking
               </span>
             </div>
           </div>
