@@ -188,7 +188,7 @@ export default function Contact() {
                   value={formData.email}
                   onChange={handleChange}
                   required
-                  className="w-full rounded-lg bg-gray-100 px-4 py-3 text-gray-900 placeholder:text-gray-500 outline-none transition focus:ring-2 focus:ring-indigo-500"
+                  className="w-full rounded-lg bg-gray-100 px-4 py-3 text-gray-900 placeholder:text-gray-400 outline-none transition focus:ring-2 focus:ring-indigo-500"
                 />
               </div>
 
@@ -200,7 +200,7 @@ export default function Contact() {
                 value={formData.subject}
                 onChange={handleChange}
                 required
-                className="w-full rounded-lg bg-gray-100 px-4 py-3 text-gray-900 placeholder:text-gray-500 outline-none transition focus:ring-2 focus:ring-indigo-500"
+                className="w-full rounded-lg bg-gray-100 px-4 py-3 text-gray-900 placeholder:text-gray-400 outline-none transition focus:ring-2 focus:ring-indigo-500"
               />
 
               {/* Message */}
@@ -211,7 +211,7 @@ export default function Contact() {
                 value={formData.message}
                 onChange={handleChange}
                 required
-                className="w-full resize-none rounded-lg bg-gray-100 px-4 py-3 text-gray-900 placeholder:text-gray-500 outline-none transition focus:ring-2 focus:ring-indigo-500"
+                className="w-full resize-none rounded-lg bg-gray-100 px-4 py-3 text-gray-900 placeholder:text-gray-400 outline-none transition focus:ring-2 focus:ring-indigo-500"
               />
 
               {/* Submit Button */}
