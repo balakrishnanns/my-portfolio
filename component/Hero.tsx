@@ -41,7 +41,7 @@ export default function Hero() {
     </svg>
   );
   return (
-    <section id="home" className="flex min-h-screen items-center pt-20">
+    <section id="home" className="flex min-h-screen items-center pb-16 pt-24 md:pb-0 md:pt-20">
       <div className="container-custom grid items-center gap-12 md:grid-cols-2">
         <div>
           {/* <p className="mb-5 font-medium text-indigo-400">
@@ -106,12 +106,29 @@ export default function Hero() {
           </div>
         </div>
 
-        <div className="flex justify-center">
-          <div className="flex h-72 w-72 items-center justify-center rounded-full border border-indigo-400/30 bg-indigo-500/10 shadow-2xl shadow-indigo-500/10 sm:h-96 sm:w-96">
-            <div className="text-center">
-              <p className="text-7xl font-bold gradient-text">7+</p>
-              <p className="mt-3 text-lg text-gray-300">Years of Experience</p>
-              <p className="mt-2 text-sm text-gray-500">Frontend Development</p>
+        <div className="flex justify-center pb-6 md:pb-0">
+          <div className="relative">
+            <div className="flex h-72 w-72 items-center justify-center rounded-full border border-indigo-400/30 bg-indigo-500/10 shadow-2xl shadow-indigo-500/10 sm:h-96 sm:w-96">
+              <div className="text-center">
+                <p className="text-7xl font-bold gradient-text">7+</p>
+                <p className="mt-3 text-lg text-gray-300">
+                  Years of Experience
+                </p>
+                <p className="mt-2 text-sm text-gray-500">
+                  Frontend Development
+                </p>
+              </div>
+            </div>
+
+            {/* Available for hire badge */}
+            <div className="absolute -bottom-4 right-0 flex items-center gap-3 rounded-2xl border border-white/10 bg-[#0b1020] px-5 py-3 shadow-xl shadow-black/40 sm:-right-4">
+              <span className="relative flex h-3 w-3">
+                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-green-400 opacity-75" />
+                <span className="relative inline-flex h-3 w-3 rounded-full bg-green-400" />
+              </span>
+              <span className="text-sm font-medium text-gray-200">
+                Available for hire
+              </span>
             </div>
           </div>
         </div>
