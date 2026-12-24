@@ -24,7 +24,9 @@ const skillGroups = [
   {
     title: "Learning Backend Development",
     skills: [
-      "Java Basics",
+      "Core Java",
+      "Oops",
+      "Collections",
       "Spring Boot",
       "Microservice",
       "MySQL",

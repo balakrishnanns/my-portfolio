@@ -85,7 +85,7 @@ export default function Hero() {
 
           <div className="mt-8 flex items-start gap-6">
             <a
-              href="https://linkedin.com/"
+              href="https://www.linkedin.com/in/balakrishnan-srinivasan-163159213/"
               target="_blank"
               rel="noreferrer"
               aria-label="LinkedIn"
